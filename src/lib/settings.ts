@@ -10,7 +10,7 @@ const DEFAULTS: Record<string, unknown> = {
   "rate_limit.export": { requests: 10, window_seconds: 3600 },
   "rate_limit.auth": { requests: 10, window_seconds: 3600 },
   "scrape.concurrency": 5,
-  "evaluate.model": "claude-sonnet-4-20250514",
+  "evaluate.model": process.env.ANTHROPIC_MODEL ?? "claude-sonnet-4-6",
   "evaluate.max_tokens": 300,
   "evaluate.concurrency": 5,
   "evaluate.calibration_max": 10,
